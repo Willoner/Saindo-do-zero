@@ -86,7 +86,7 @@ const OrdensServico = () => {
                   filtrarPorStatus(status).map(os => (
                     <button
                       key={os.id}
-                      onClick={() => toast.info('Detalhes da OS em desenvolvimento')}
+                      onClick={() => navigate(`/ordens-servico/${os.id}`)}
                       data-testid={`os-${os.codigo}`}
                       className="w-full p-6 bg-white border border-slate-200 rounded-sm hover:shadow-sm hover:border-slate-300 transition-all text-left"
                     >
