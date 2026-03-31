@@ -1,0 +1,114 @@
+{
+  "theme": "LIGHT",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "vibe": "Authority, Clarity, Truth - Professional Automotive",
+  "typography": {
+    "headings": {
+      "family": "Outfit, sans-serif",
+      "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-slate-900",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-slate-800",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight text-slate-800",
+      "h4": "text-lg sm:text-xl font-medium text-slate-800"
+    },
+    "body": {
+      "family": "Manrope, sans-serif",
+      "base": "text-base text-slate-600 leading-relaxed",
+      "small": "text-sm text-slate-500",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-slate-400"
+    }
+  },
+  "colors": {
+    "brand": {
+      "primary": "bg-slate-900",
+      "primary_text": "text-slate-900",
+      "primary_hover": "hover:bg-slate-800 hover:text-white",
+      "secondary": "bg-blue-600",
+      "secondary_text": "text-blue-600",
+      "secondary_hover": "hover:bg-blue-700 hover:text-white"
+    },
+    "surface": {
+      "background": "bg-slate-50",
+      "card": "bg-white",
+      "card_border": "border-slate-200",
+      "input_bg": "bg-slate-50",
+      "input_border": "border-slate-200",
+      "input_focus": "focus:border-slate-900 focus:ring-1 focus:ring-slate-900"
+    },
+    "status": {
+      "aguardando": {
+        "bg": "bg-amber-100",
+        "text": "text-amber-800",
+        "border": "border-amber-200"
+      },
+      "em_andamento": {
+        "bg": "bg-blue-100",
+        "text": "text-blue-800",
+        "border": "border-blue-200"
+      },
+      "pausada": {
+        "bg": "bg-rose-100",
+        "text": "text-rose-800",
+        "border": "border-rose-200"
+      },
+      "concluidas": {
+        "bg": "bg-emerald-100",
+        "text": "text-emerald-800",
+        "border": "border-emerald-200"
+      }
+    }
+  },
+  "layout": {
+    "spacing": {
+      "section_gap": "gap-8 sm:gap-12",
+      "card_padding": "p-6 sm:p-8",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+    },
+    "structure": {
+      "header": "Sticky top header with glassmorphism (backdrop-blur-xl bg-white/80 border-b border-slate-200)",
+      "navigation": "Responsive: Bottom Navigation on Mobile (fixed bottom-0 w-full bg-white border-t border-slate-200 z-50), Sidebar on Desktop (hidden lg:flex w-64 border-r border-slate-200 h-screen sticky top-0 bg-slate-50)",
+      "cards": "Sharp edges (rounded-none or max rounded-sm), flat surface, 1px solid border (border-slate-200), no drop shadow by default, hover:shadow-sm hover:border-slate-300 transition-all",
+      "grid": "Use strict bento-style grids for dashboard metrics. grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+    }
+  },
+  "motion": {
+    "hover": "transition-colors duration-200 ease-in-out",
+    "active": "active:scale-[0.98]",
+    "list_item": "transition-transform duration-200 hover:-translate-y-1 hover:shadow-md"
+  },
+  "components_instructions": {
+    "icons": "Use lucide-react for all icons. Stroke width 2, slate-500 default color.",
+    "charts": "Use Recharts for the bar and pie charts in the OS details modal/view. Bar chart: x-axis month, y-axis count. Pie chart: distribution of status. Use the colors.status palette for pie chart slices.",
+    "calendar": "Use a custom or light-weight calendar library like react-big-calendar or build a simple grid. The event creation MUST trigger a new OS creation.",
+    "forms": "Use standard HTML elements customized with Tailwind or minimal Shadcn components. Inputs must have clear focus states.",
+    "modals": "Use Shadcn Dialog for modals (or custom div with fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50).",
+    "pdf": "Use @react-pdf/renderer or print media query to generate the PDF.",
+    "testing": "All interactive elements MUST have data-testid attributes."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "profile",
+        "description": "Administrator Profile Photo",
+        "url": "https://images.pexels.com/photos/4489774/pexels-photo-4489774.jpeg"
+      },
+      {
+        "category": "vehicle",
+        "description": "Vehicle placeholder 1",
+        "url": "https://images.unsplash.com/photo-1773632392713-996a9cfc76d8"
+      },
+      {
+        "category": "vehicle",
+        "description": "Vehicle placeholder 2",
+        "url": "https://images.pexels.com/photos/33814736/pexels-photo-33814736.jpeg"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: lucide-react, recharts (for charts), date-fns (for calendar/date handling).",
+    "Implement the 7 screens exactly as requested: Dashboard, Clientes, Cadastro, OS, Estoque, Agenda, Ferramentas.",
+    "Ensure the Agenda event creation automatically generates an 'Aguardando' OS.",
+    "Use a clean, professional automotive theme with Slate/Metallic Grays and strict grid layouts.",
+    "Implement the responsive layout: Bottom Nav for mobile, Top Header for generic context or Sidebar for Desktop.",
+    "The Dashboard OS cards should be clickable to show the modal/view with Recharts."
+  ]
+}
